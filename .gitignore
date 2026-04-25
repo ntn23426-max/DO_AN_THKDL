@@ -1,0 +1,12 @@
+# Visual Studio / SSIS / SSAS
+.vs/
+**/bin/
+**/obj/
+*.user
+
+# SQL Server
+*.bak
+
+# Others
+*.log
+*.tmp
